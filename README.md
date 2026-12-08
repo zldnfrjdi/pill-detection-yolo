@@ -4,9 +4,7 @@
 
 `2026.06.26 ~ 2026.07.14` · 5인 팀 프로젝트 (팀 "약간천재들") · Kaggle 형식 리더보드 대회
 
-> 이 레포는 팀 레포를 포크해, 제가 맡은 **Experimentation Lead** 작업(실험 설계, 데이터 정제, 성능 평가) 중심으로 재정리한 버전입니다.
-
-> 원본 팀 레포: [https://github.com/hyeoksang1015/medication-detection.git]
+> 이 레포는 [팀 레포](https://github.com/hyeoksang1015/medication-detection)를 포크해, 제가 맡은 **Experimentation Lead** 작업(실험 설계, 데이터 정제, 성능 평가) 중심으로 재정리한 버전입니다.
 
 ### 결과 요약
 
